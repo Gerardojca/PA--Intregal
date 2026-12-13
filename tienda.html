@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cacao Puro - Tienda</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27%23d97706%27%3E%3Cpath d=%27M1 12.5A1.5 1.5 0 0 0 2.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-1h.5A2.5 2.5 0 0 0 16 9v-1a2.5 2.5 0 0 0-2.5-2.5H12V4a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v8.5zm11-5h1.5A1.5 1.5 0 0 1 15 9v1a1.5 1.5 0 0 1-1.5 1.5H12v-4z%27/%3E%3C/svg%3E">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-cup-hot-fill text-warning"></i> Cacao Puro
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <h1 class="text-center text-uppercase fw-bold">Nuestra Tienda</h1>
+    <p class="lead text-center">Explora nuestras tabletas, chocolates para taza y presentaciones especiales.</p>
+
+    <div class="text-center mb-4">
+      <button type="button" class="btn btn-outline-primary" data-bs-toggle="popover" data-bs-placement="bottom" title="Información de Envío" data-bs-content="Realizamos envíos en lotes semanales con empaque protector.">
+        <i class="bi bi-truck me-1"></i> Información de Envío
+      </button>
+    </div>
+
+    <ul class="nav nav-tabs justify-content-center mb-4" id="pestanasTienda" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active fw-semibold" id="tab-tabletas" data-bs-toggle="tab" data-bs-target="#panel-tabletas" type="button" role="tab" aria-controls="panel-tabletas" aria-selected="true">
+          <i class="bi bi-grid me-1"></i> Tabletas de Cacao
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link fw-semibold" id="tab-especiales" data-bs-toggle="tab" data-bs-target="#panel-especiales" type="button" role="tab" aria-controls="panel-especiales" aria-selected="false">
+          <i class="bi bi-cup-hot me-1"></i> Taza y Presentaciones Especiales
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="contenidoPestanasTienda">
+      <div class="tab-pane fade show active" id="panel-tabletas" role="tabpanel" aria-labelledby="tab-tabletas">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <img src="img/bitter.webp" class="card-img-top img-fluid img-tarjeta" alt="Cacao Bitter 70%">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Cacao Bitter 70%</h2>
+                <p class="card-text">Tableta de cacao intenso con notas naturales.</p>
+                <p class="fw-bold fs-5 mb-3">S/ 18.00</p>
+                <div class="d-flex justify-content-center gap-2 mt-auto">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="70% cacao seleccionado">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-nombre="Cacao Bitter 70%" data-precio="S/ 18.00" data-detalle="Tableta artesanal con 70% de cacao peruano, sabor profundo y final limpio.">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <img src="img/cacaoleche.avif" class="card-img-top img-fluid img-tarjeta" alt="Chocolate con Leche">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Chocolate con Leche</h2>
+                <p class="card-text">Dulce suave y textura cremosa tradicional.</p>
+                <p class="fw-bold fs-5 mb-3">S/ 16.00</p>
+                <div class="d-flex justify-content-center gap-2 mt-auto">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Ideal para toda la familia">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-nombre="Chocolate con Leche" data-precio="S/ 16.00" data-detalle="Tableta suave con leche y cacao natural, perfecta para merienda o regalo.">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <img src="img/cacaofon.jpg" class="card-img-top img-fluid img-tarjeta" alt="Cacao Extra Puro 85%">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Cacao Extra Puro 85%</h2>
+                <p class="card-text">Alto porcentaje de cacao para paladares exigentes.</p>
+                <p class="fw-bold fs-5 mb-3">S/ 20.00</p>
+                <div class="d-flex justify-content-center gap-2 mt-auto">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Tueste en lote pequeño">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-nombre="Cacao Extra Puro 85%" data-precio="S/ 20.00" data-detalle="Elaborado con 85% de pasta de cacao, notas marcadas a cacao y frutos secos.">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="panel-especiales" role="tabpanel" aria-labelledby="tab-especiales">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <img src="img/cacaotaza.webp" class="card-img-top img-fluid img-tarjeta" alt="Pasta de Cacao para Taza">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Pasta para Taza 250g</h2>
+                <p class="card-text">Chocolate tradicional para preparar en olla o taza.</p>
+                <p class="fw-bold fs-5 mb-3">S/ 22.00</p>
+                <div class="d-flex justify-content-center gap-2 mt-auto">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Rinde varias tazas">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-nombre="Pasta para Taza 250g" data-precio="S/ 22.00" data-detalle="Pasta de cacao lista para disolver en agua o leche caliente.">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <img src="img/cacaofon2.jpg" class="card-img-top img-fluid img-tarjeta" alt="Pack Degustación">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Pack Degustación</h2>
+                <p class="card-text">Selección variada de nuestras tabletas principales.</p>
+                <p class="fw-bold fs-5 mb-3">S/ 45.00</p>
+                <div class="d-flex justify-content-center gap-2 mt-auto">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Incluye 3 presentaciones">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-nombre="Pack Degustación" data-precio="S/ 45.00" data-detalle="Pack ideal para probar distintos porcentajes y estilos de cacao puro.">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <img src="img/tienda.jpg" class="card-img-top img-fluid img-tarjeta" alt="Caja Regalo Cacao Puro">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Caja Regalo Cacao Puro</h2>
+                <p class="card-text">Presentación especial para obsequios y eventos.</p>
+                <p class="fw-bold fs-5 mb-3">S/ 58.00</p>
+                <div class="d-flex justify-content-center gap-2 mt-auto">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Empaque especial">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-nombre="Caja Regalo Cacao Puro" data-precio="S/ 58.00" data-detalle="Estuche listo para regalar con selección de chocolates de cacao natural.">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="tituloModalProducto" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5 fw-bold" id="tituloModalProducto">Detalle del Producto</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="fw-semibold mb-1" id="modalNombreProducto"></p>
+          <p class="text-success fw-bold mb-2" id="modalPrecioProducto"></p>
+          <p class="mb-0" id="modalDetalleProducto"></p>
+        </div>
+        <div class="modal-footer">
+          <a href="contacto.html" class="btn btn-success">Solicitar pedido</a>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-2">Cacao Puro - Chocolate de Cacao</p>
+      <div class="d-flex justify-content-center gap-3 mb-2">
+        <a href="index.html" class="text-white-50 text-decoration-none">Inicio</a>
+        <a href="nosotros.html" class="text-white-50 text-decoration-none">Nosotros</a>
+        <a href="tienda.html" class="text-white-50 text-decoration-none">Tienda</a>
+        <a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a>
+        <a href="blog.html" class="text-white-50 text-decoration-none">Blog</a>
+        <a href="noticias.html" class="text-white-50 text-decoration-none">Noticias</a>
+      </div>
+      <div class="d-flex justify-content-center gap-3 fs-5">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="text-white" aria-label="Facebook">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="text-white" aria-label="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="text-white" aria-label="YouTube">
+          <i class="bi bi-youtube"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+      new bootstrap.Tooltip(el);
+    });
+    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (el) {
+      new bootstrap.Popover(el);
+    });
+    var modalProducto = document.getElementById('modalProducto');
+    modalProducto.addEventListener('show.bs.modal', function (event) {
+      var boton = event.relatedTarget;
+      document.getElementById('modalNombreProducto').textContent = boton.getAttribute('data-nombre');
+      document.getElementById('modalPrecioProducto').textContent = boton.getAttribute('data-precio');
+      document.getElementById('modalDetalleProducto').textContent = boton.getAttribute('data-detalle');
+    });
+  </script>
+</body>
+</html>

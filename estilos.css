@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fbf8f5;
+  color: #212529;
+  overflow-x: hidden;
+}
+
+.foto-slide {
+  height: 260px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .foto-slide {
+    height: 380px;
+  }
+}
+
+.img-tarjeta {
+  height: 220px;
+  object-fit: cover;
+}
+
+.foto-equipo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.img-blog {
+  height: 200px;
+  object-fit: cover;
+}
+
+.scrollspy-contenido {
+  max-height: 520px;
+  overflow-y: auto;
+}
